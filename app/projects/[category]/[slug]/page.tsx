@@ -83,7 +83,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                 alt={project.title}
                 width={project.imageWidth ?? 1600}
                 height={project.imageHeight ?? 1000}
-                className="h-auto max-h-[640px] w-auto max-w-full object-contain"
+                className="h-auto max-h-[640px] w-full object-contain"
                 sizes="(min-width: 1024px) 700px, 100vw"
                 priority
               />

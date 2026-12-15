@@ -18,13 +18,18 @@ export function Hero() {
           <div className="pointer-events-none absolute -inset-4 hidden rounded-2xl bg-zinc-950/35 shadow-2xl shadow-black/40 backdrop-blur-xl dark:block sm:-inset-6 sm:rounded-3xl md:-inset-8" />
 
           <div className="hero-grid relative">
-            <h1
+            <div
               style={{ gridArea: "heading" }}
-              className="animate-fade-up min-w-0 max-w-4xl text-balance text-center text-5xl font-medium leading-[1.1] tracking-tight text-zinc-950 opacity-0 sm:text-left sm:text-6xl md:text-7xl dark:text-zinc-50"
+              className="flex min-w-0 flex-col gap-3 sm:gap-4"
             >
-              <span className="sr-only">Madaly Gregory — </span>
-              <span className="text-zinc-950 dark:text-zinc-50">MADALY</span>
-            </h1>
+              <h1 className="animate-fade-up max-w-4xl text-balance text-center text-5xl font-medium leading-[1.1] tracking-tight text-zinc-950 opacity-0 sm:text-left sm:text-6xl md:text-7xl dark:text-zinc-50">
+                <span className="sr-only">Madaly Gregory — </span>
+                <span className="text-zinc-950 dark:text-zinc-50">MADALY</span>
+              </h1>
+              <p className="animate-fade-up text-balance text-center font-mono text-base tracking-wide text-zinc-950 opacity-0 [animation-delay:40ms] sm:text-left sm:text-lg dark:text-zinc-50">
+                Physics B.S. | Software, Test, &amp; Simulation
+              </p>
+            </div>
 
             <div
               style={{ gridArea: "photo" }}
@@ -37,7 +42,7 @@ export function Hero() {
               style={{ gridArea: "bio" }}
               className="animate-fade-up mx-auto max-w-2xl text-balance text-center text-lg leading-relaxed text-zinc-700 opacity-0 [animation-delay:80ms] sm:mx-0 sm:text-left sm:text-xl dark:text-zinc-300"
             >
-              Software engineer and computational physicist building systems
+              Software engineer building systems
               combining code, the physics of our universe, and hardware. With
               7+ years of programming experience, 2+ years of Fortune 500
               software engineering + IoT internships, and a B.S. in Physics as

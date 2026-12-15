@@ -240,6 +240,39 @@ export const projects: Project[] = [
 
   // ---------- Electrical Engineering ----------
   {
+    slug: "l1-l2-flight-computer-hil",
+    title: "Rocket Flight Computer with Python HIL Test Harness",
+    categories: [
+      "electrical-engineering",
+      "software-engineering",
+      "computational-physics",
+    ],
+    summary:
+      "Custom avionics for my Tripoli Level 1 certification flight through WAC: an STM32 Nucleo-H723ZG flight computer that estimates altitude from a BMP388 barometer, measures acceleration and angular rate on a BMI088 IMU, tracks position with an ATGM336H GPS, logs the flight to microSD, and records 915 MHz LoRa telemetry. A Python hardware-in-the-loop harness on my laptop talks to the board over UART so I can stream simulated sensor data, detect true apogee, and compare the measured trajectory to my C++ rocket sim. Level 1 is a sensing, logging, and recovery location flight. Level 2 is planned to add parachute release at true apogee.",
+    highlights: [
+      "Designed the v1 flight computer architecture around the Nucleo-H723ZG: BMP388 and BMI088 on SPI, GPS on UART, microSD logging and an E22-900M22S LoRa module (SX1262) on SPI, and a 2S 7.4 V 350 mAh LiPo feeding a 5 V buck into the Nucleo E5V rail plus a 3.3 V regulator for the sensor and radio rails.",
+      "Developing the host side in Python from a laptop: a HIL simulator that injects barometer, IMU, and GPS streams over USB-CDC, plus the tooling to record telemetry and inspect flight logs before real launch.",
+      "Using the L1 flight as a data recorder and trajectory measurement. The computer is meant to detect true apogee from the measured flight, log the ascent and descent, and use GPS so I can locate the rocket after landing.",
+      "Comparing the recorded trajectory, and live telemetry when the LoRa link is up, against my rocket sim (see projects). The point of that comparison is to validate the C++ integrator and see which physics and flight scenarios the model still needs.",
+      "Keeping the L1 computer to sensing, apogee detection, logging, telemetry, and GPS recovery. After that detector and the flight state logic have been exercised on the harness and on the L1 flight, L2 is planned to release the parachute at true apogee.",
+    ],
+    stack: [
+      "STM32 Nucleo-H723ZG",
+      "Python",
+      "HIL Testing",
+      "BMP388",
+      "BMI088",
+      "ATGM336H GPS",
+      "LoRa SX1262",
+    ],
+    tags: ["Electrical Engineering", "Embedded Systems", "Hardware"],
+    date: "2026-12-01",
+    ongoing: true,
+    image: "/projects/l1-flight-computer-v1-schematic.svg",
+    imageWidth: 2794,
+    imageHeight: 1969,
+  },
+  {
     slug: "portable-electric-cloud-chamber",
     title: "Portable Electric Cloud Chamber",
     categories: ["electrical-engineering"],
