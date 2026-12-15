@@ -18,18 +18,20 @@ export function Hero() {
           <div className="pointer-events-none absolute -inset-4 hidden rounded-2xl bg-zinc-950/35 shadow-2xl shadow-black/40 backdrop-blur-xl dark:block sm:-inset-6 sm:rounded-3xl md:-inset-8" />
 
           <div className="hero-grid relative">
-            <div
+            <h1
               style={{ gridArea: "heading" }}
-              className="flex min-w-0 flex-col gap-3 sm:gap-4"
+              className="animate-fade-up min-w-0 max-w-4xl text-balance text-center text-5xl font-medium leading-[1.1] tracking-tight text-zinc-950 opacity-0 sm:text-left sm:text-6xl md:text-7xl dark:text-zinc-50"
             >
-              <h1 className="animate-fade-up max-w-4xl text-balance text-center text-5xl font-medium leading-[1.1] tracking-tight text-zinc-950 opacity-0 sm:text-left sm:text-6xl md:text-7xl dark:text-zinc-50">
-                <span className="sr-only">Madaly Gregory — </span>
-                <span className="text-zinc-950 dark:text-zinc-50">MADALY</span>
-              </h1>
-              <p className="animate-fade-up text-balance text-center font-mono text-base tracking-wide text-zinc-950 opacity-0 [animation-delay:40ms] sm:text-left sm:text-lg dark:text-zinc-50">
-                Physics B.S. | Software, Test, &amp; Simulation
-              </p>
-            </div>
+              <span className="sr-only">Madaly Gregory — </span>
+              <span className="text-zinc-950 dark:text-zinc-50">MADALY</span>
+            </h1>
+
+            <p
+              style={{ gridArea: "tagline" }}
+              className="animate-fade-up min-w-0 text-balance text-center font-mono text-base tracking-wide text-zinc-950 opacity-0 [animation-delay:40ms] mt-4 sm:-mt-4 sm:text-left sm:text-lg dark:text-zinc-50"
+            >
+              Physics B.S. | Software, Test, &amp; Simulation
+            </p>
 
             <div
               style={{ gridArea: "photo" }}

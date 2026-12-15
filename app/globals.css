@@ -140,8 +140,8 @@
 
   /*
    * Hero layout grid. On mobile, everything stacks in a single column —
-   * heading, then the profile photo directly beneath the name, then bio,
-   * CTAs, and stats. From `sm` up, the photo moves beside the text
+   * heading, then the profile photo directly beneath the name, then the
+   * tagline, bio, CTAs, and stats. From `sm` up, the photo moves beside the text
    * column instead, spanning its full height (heading + bio + CTAs +
    * stats stacked to its left), matching the original side-by-side
    * desktop layout.
@@ -154,6 +154,7 @@
     grid-template-areas:
       "heading"
       "photo"
+      "tagline"
       "bio"
       "cta"
       "stats";
@@ -166,6 +167,7 @@
       row-gap: 2rem;
       grid-template-areas:
         "heading photo"
+        "tagline photo"
         "bio photo"
         "cta photo"
         "stats photo";
