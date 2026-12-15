@@ -253,8 +253,8 @@ export const projects: Project[] = [
       "Designed the v1 flight computer architecture around the Nucleo-H723ZG: BMP388 and BMI088 on SPI, GPS on UART, microSD logging and an E22-900M22S LoRa module (SX1262) on SPI, and a 2S 7.4 V 350 mAh LiPo feeding a 5 V buck into the Nucleo E5V rail plus a 3.3 V regulator for the sensor and radio rails.",
       "Developing the host side in Python from a laptop: a HIL simulator that injects barometer, IMU, and GPS streams over USB-CDC, plus the tooling to record telemetry and inspect flight logs before real launch.",
       "Using the L1 flight as a data recorder and trajectory measurement. The computer is meant to detect true apogee from the measured flight, log the ascent and descent, and use GPS so I can locate the rocket after landing.",
-      "Comparing the recorded trajectory, and live telemetry when the LoRa link is up, against my rocket sim (see projects). The point of that comparison is to validate the C++ integrator and see which physics and flight scenarios the model still needs.",
-      "Keeping the L1 computer to sensing, apogee detection, logging, telemetry, and GPS recovery. After that detector and the flight state logic have been exercised on the harness and on the L1 flight, L2 is planned to release the parachute at true apogee.",
+      "Comparing the recorded trajectory, and live telemetry when the LoRa link is up, against my rocket simulation (see projects). The point of that comparison is to validate the C++ integrator and see which physics and flight scenarios the model still needs.",
+      "Keeping the L1 computer to sensing, apogee detection, logging, telemetry, and GPS recovery. After that detector and the flight state logic have been validated on the harness and on the L1 flight, L2 is planned to release the parachute at true apogee.",
     ],
     stack: [
       "STM32 Nucleo-H723ZG",
@@ -280,8 +280,8 @@ export const projects: Project[] = [
       "Designed and built a reusable, dry-ice-free cloud chamber system using eight cascaded Peltier thermoelectric coolers and a closed-loop water cooling system, sustaining the −26°C gradient needed to visualize ionizing radiation tracks including cosmic rays. Collaborated with mechanical engineer Branden Floyd who taught me how to solder, 3D print, and design the cooling system. Invited to present the device to the college's Board of Trustees, made available to students as a public demonstration tool, and awarded Outstanding STEM Project.",
     highlights: [
       "Started from explicit build constraints (budget, team skill, energy usage, and a −26 °C target), then modeled the assembly in Fusion 360: 3D-printed base with channels for coolant hoses, wiring, inset LED strips, and a aligned, sealed glass chamber.",
-      "Built a closed-loop water cooling path (pump, radiators, aluminum blocks) and improved heat transfer with a copper spreader, thermal paste, and insulating foam around the stack and tank seal to cut parasitic heating.",
-      "Tested thermal performance after each integration step; when early Peltiers could not hold the required ΔT, iteratively replaced modules, increased supply capacity, and cascaded mixed 12712 / 12709 stages until the chamber held sub −26 °C for extended runs.",
+      "Built a closed-loop water cooling path (pump, radiators, aluminum blocks) and improved heat transfer with a copper plate, thermal paste, and insulating foam around the peltiers and tank seal to cut parasitic heating.",
+      "Tested thermal performance after each integration step. When early Peltiers could not hold the required ΔT, iteratively replaced modules, increased supply capacity, and cascaded mixed 12712 / 12709 stages until the chamber held sub −26 °C for extended runs.",
       "Matched drive levels to each cascade tier (13 V on the lower stage, ~9 V on the upper) and planned dedicated power dividers to feed the upper Peltiers at a regulated 9 V instead of an improvised battery hookup—prioritizing safe, repeatable power delivery.",
       "Chose Peltier stacks over compressor refrigeration to reach chamber temperatures without hazardous fluids such as freon. Replaced with a portable, dry-ice-free setup suited for classroom demonstrations.",
       "After misleading Peltier specs surfaced in testing, adopted a stricter parts workflow: verify manufacturer claims (including joule heating), favor third-party certified hardware when data must be trusted, and re-test after every wiring or cooling change.",
@@ -297,7 +297,7 @@ export const projects: Project[] = [
     date: "2024-03-13",
     image: "/projects/cloud-chamber.jpg",
     imageWidth: 1600,
-    imageHeight: 1200,
+    imageHeight: 1200,spreader
     links: {
       writeup:
         "https://www.linkedin.com/posts/madalygregory_moving-into-my-last-year-of-undergraduate-ugcPost-7398862499166662656-3Mqc",
@@ -339,7 +339,7 @@ export const projects: Project[] = [
       "Developed Arduino software to convert differential sensor readings into binary data streams, and map quantum optical states to random digit outputs.",
       "Designed custom 3D-printed component mounts in CAD to align and stabilize the laser and beamsplitter along a level horizontal axis.",
       "Tested the bit stream statistically: every trial returned a single repeated digit, giving 35.4% zeros (χ² = 46.2, p < 10⁻⁹), so the generator failed.",
-      "Diagnosed the failure quantitatively: a photon-flux estimate puts shot noise about 3,000× below one ADC step, polarization-dependent split ratios (Malus's law) flipped the winning channel between trials, and the 20–30 ms photoresistor response made readings depend on the previous one.",
+      "Diagnosed the failure quantitatively: a photon flux estimate puts shot noise about 3,000× below one ADC step, polarization-dependent split ratios (Malus's law) flipped the winning channel between trials, and the 20–30 ms photoresistor response made readings depend on the previous one.",
       "Documented design revisions, evaluating a photodiode sensor replacement and laser power attenuation to eliminate detector noise and improve quantum signal isolation.",
     ],
     stack: [
