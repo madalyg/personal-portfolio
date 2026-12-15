@@ -297,7 +297,7 @@ export const projects: Project[] = [
     date: "2024-03-13",
     image: "/projects/cloud-chamber.jpg",
     imageWidth: 1600,
-    imageHeight: 1200,spreader
+    imageHeight: 1200,
     links: {
       writeup:
         "https://www.linkedin.com/posts/madalygregory_moving-into-my-last-year-of-undergraduate-ugcPost-7398862499166662656-3Mqc",
