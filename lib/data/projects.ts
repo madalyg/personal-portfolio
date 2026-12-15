@@ -248,7 +248,7 @@ export const projects: Project[] = [
       "computational-physics",
     ],
     summary:
-      "Custom avionics for my Tripoli Level 1 certification flight through WAC: an STM32 Nucleo-H723ZG flight computer that estimates altitude from a BMP388 barometer, measures acceleration and angular rate on a BMI088 IMU, tracks position with an ATGM336H GPS, logs the flight to microSD, and records 915 MHz LoRa telemetry. A Python hardware-in-the-loop harness on my laptop talks to the board over UART so I can stream simulated sensor data, detect true apogee, and compare the measured trajectory to my C++ rocket sim. Level 1 is a sensing, logging, and recovery location flight. Level 2 is planned to add parachute release at true apogee.",
+      "Custom avionics I'm validating with my Tripoli Level 1 certification flight through WAC: an STM32 Nucleo-H723ZG flight computer that estimates altitude from a BMP388 barometer, measures acceleration and angular rate on a BMI088 IMU, tracks position with an ATGM336H GPS, logs the flight to microSD, and records 915 MHz LoRa telemetry. A Python hardware-in-the-loop harness on my laptop talks to the board over UART so I can stream simulated sensor data, detect true apogee, and compare the measured trajectory to my C++ rocket sim. Level 1 is a sensing, logging, and recovery location flight. Level 2 is planned to add parachute release at true apogee.",
     highlights: [
       "Designed the v1 flight computer architecture around the Nucleo-H723ZG: BMP388 and BMI088 on SPI, GPS on UART, microSD logging and an E22-900M22S LoRa module (SX1262) on SPI, and a 2S 7.4 V 350 mAh LiPo feeding a 5 V buck into the Nucleo E5V rail plus a 3.3 V regulator for the sensor and radio rails.",
       "Developing the host side in Python from a laptop: a HIL simulator that injects barometer, IMU, and GPS streams over USB-CDC, plus the tooling to record telemetry and inspect flight logs before real launch.",
@@ -269,8 +269,8 @@ export const projects: Project[] = [
     date: "2026-12-01",
     ongoing: true,
     image: "/projects/l1-flight-computer-v1-schematic.svg",
-    imageWidth: 2794,
-    imageHeight: 1969,
+    imageWidth: 2654,
+    imageHeight: 1829,
   },
   {
     slug: "portable-electric-cloud-chamber",
