@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -11,6 +12,29 @@ import { pageMetadata } from "@/lib/seo/page-metadata";
 
 interface PageProps {
   params: Promise<{ category: string; slug: string }>;
+}
+
+const INLINE_LINK = /\[([^\]]+)\]\(([^)]+)\)/g;
+
+function renderInlineLinks(text: string) {
+  const parts: ReactNode[] = [];
+  let lastIndex = 0;
+  for (const match of text.matchAll(INLINE_LINK)) {
+    const [full, label, href] = match;
+    parts.push(text.slice(lastIndex, match.index));
+    parts.push(
+      <Link
+        key={match.index}
+        href={href}
+        className="text-accent-dim underline decoration-accent/40 underline-offset-4 transition-colors duration-200 hover:text-accent hover:decoration-accent"
+      >
+        {label}
+      </Link>
+    );
+    lastIndex = match.index + full.length;
+  }
+  parts.push(text.slice(lastIndex));
+  return parts;
 }
 
 export function generateStaticParams() {
@@ -97,7 +121,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           {project.highlights && project.highlights.length > 0 && (
             <ul className="max-w-2xl list-disc space-y-3 pl-5 text-base leading-relaxed text-zinc-700 dark:text-zinc-300">
               {project.highlights.map((item) => (
-                <li key={item}>{item}</li>
+                <li key={item}>{renderInlineLinks(item)}</li>
               ))}
             </ul>
           )}
