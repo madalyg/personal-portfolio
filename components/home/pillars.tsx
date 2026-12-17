@@ -13,7 +13,7 @@ export function Pillars() {
     <section className="border-b border-zinc-200 dark:border-zinc-800">
       <div className="container-page py-20 sm:py-24">
         <SectionHeading
-          eyebrow="Core Skills"
+          eyebrow="Skills"
           // title="Three disciplines, one vision"
           title="Focus areas:"
           //description="Every project I take on draws from at least one of these domains, sometimes all three."

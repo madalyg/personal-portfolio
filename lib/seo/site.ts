@@ -15,7 +15,7 @@ export const SITE = {
   /** Natural name variants people may use when searching for the site. */
   alternateNames: ["Madaly G", "Madaly", "Maddi Gregory"],
   defaultTitle:
-    "Madaly Gregory | Software Engineer & Computational Physicist",
+    "Madaly Gregory | Software Engineer · B.S. Physics",
   defaultDescription:
     "Madaly Gregory's official portfolio: software engineer and computational physicist building at the intersection of code, physics, and hardware. Research in computational astrophysics, Fortune 500 software experience, B.S. Physics, M.S. Electrical Engineering (in progress).",
   locale: "en_US",
