@@ -11,7 +11,7 @@ export const pillars: Pillar[] = [
     index: "01",
     title: "Software Engineering & Embedded Systems",
     description:
-      "Over two years building consumer-facing and internal software on the Internet-of-Things team at T-Mobile: the full lifecycle, from architecture to CI/CD deployment.",
+      "Over two years building consumer-facing and internal software on the Internet-of-Things team at T-Mobile: the full lifecycle, from architecture to deployment.",
     skills: [
       "Python / Java / TypeScript / C++",
       "AWS · PostgreSQL · Node.js · Flask",
@@ -26,7 +26,7 @@ export const pillars: Pillar[] = [
     index: "02",
     title: "Computational Physics",
     description:
-      "Physics research applying machine learning and numerical methods to astrophysics and optical sensor data, from supermassive black holes to quantum information.",
+      "Physics research applying machine learning and numerical methods to quasar spectra and optical sensor data.",
     skills: [
       "Monte Carlo Analysis",
       "Signal Processing (FFT, Denoising)",
@@ -40,7 +40,7 @@ export const pillars: Pillar[] = [
     index: "03",
     title: "Electrical & Hardware Systems",
     description:
-      "Hands-on hardware design, from a custom designed cloud chamber to laser optics experiments — combining circuits, sensors, and data into complete physical systems.",
+      "Hardware design, from a custom designed cloud chamber to laser optics experiments — combining circuits, sensors, and data into complete physical systems.",
     skills: [
       "Electrical / Hardware Interfacing",
       "Microcontrollers",

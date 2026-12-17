@@ -123,7 +123,7 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center gap-2 rounded-sm border border-accent/40 bg-accent/10 px-5 py-2.5 font-mono text-sm uppercase tracking-widest text-accent-dim transition-all duration-300 ease-precise hover:bg-accent/20 dark:border-accent/55 dark:bg-accent/15 dark:hover:bg-accent/30;
+    @apply inline-flex items-center gap-2 rounded-sm border border-zinc-300 px-5 py-2.5 font-mono text-sm uppercase tracking-widest text-zinc-800 transition-all duration-300 ease-precise hover:border-zinc-400 hover:text-zinc-950 dark:border-zinc-500 dark:text-zinc-100 dark:hover:border-zinc-400 dark:hover:text-white;
   }
 
   .btn-secondary {
@@ -141,10 +141,10 @@
   /*
    * Hero layout grid. On mobile, everything stacks in a single column —
    * heading, then the profile photo directly beneath the name, then the
-   * bio, CTAs, and stats. From `sm` up, the photo moves beside the text
-   * column instead, spanning its full height (heading + bio + CTAs +
+   * CTAs and stats. From `sm` up, the photo moves beside the text
+   * column instead, spanning its full height (heading + CTAs +
    * stats stacked to its left), matching the original side-by-side
-   * desktop layout.
+   * desktop layout. The bio copy is kept in the markup but hidden.
    */
   .hero-grid {
     display: grid;
@@ -154,7 +154,6 @@
     grid-template-areas:
       "heading"
       "photo"
-      "bio"
       "cta"
       "stats";
   }
@@ -166,7 +165,6 @@
       row-gap: 2rem;
       grid-template-areas:
         "heading photo"
-        "bio photo"
         "cta photo"
         "stats photo";
     }

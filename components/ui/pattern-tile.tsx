@@ -1,3 +1,4 @@
+import { useId } from "react";
 import { cn } from "@/lib/utils";
 
 type PatternVariant = "circuit" | "orbit" | "terminal";
@@ -13,6 +14,14 @@ interface PatternTileProps {
  * component boundary (aspect ratio + overlay treatment) stays the same.
  */
 export function PatternTile({ pattern, className }: PatternTileProps) {
+  const uid = useId().replace(/:/g, "");
+  const patternIds = {
+    terminal: `pattern-terminal-${uid}`,
+    circuit: `pattern-circuit-${uid}`,
+    orbit: `pattern-orbit-${uid}`,
+  };
+  const fadeId = `tile-fade-${uid}`;
+
   return (
     <div
       className={cn(
@@ -27,7 +36,7 @@ export function PatternTile({ pattern, className }: PatternTileProps) {
       >
         <defs>
           <pattern
-            id={`pattern-terminal`}
+            id={patternIds.terminal}
             width="28"
             height="28"
             patternUnits="userSpaceOnUse"
@@ -38,7 +47,7 @@ export function PatternTile({ pattern, className }: PatternTileProps) {
           </pattern>
 
           <pattern
-            id="pattern-circuit"
+            id={patternIds.circuit}
             width="60"
             height="60"
             patternUnits="userSpaceOnUse"
@@ -55,7 +64,7 @@ export function PatternTile({ pattern, className }: PatternTileProps) {
           </pattern>
 
           <pattern
-            id="pattern-orbit"
+            id={patternIds.orbit}
             width="80"
             height="80"
             patternUnits="userSpaceOnUse"
@@ -82,7 +91,7 @@ export function PatternTile({ pattern, className }: PatternTileProps) {
             <circle cx="40" cy="40" r="3" fill="currentColor" />
           </pattern>
 
-          <radialGradient id="tile-fade" cx="50%" cy="35%" r="75%">
+          <radialGradient id={fadeId} cx="50%" cy="35%" r="75%">
             <stop
               offset="0%"
               stopOpacity="0"
@@ -96,8 +105,8 @@ export function PatternTile({ pattern, className }: PatternTileProps) {
           </radialGradient>
         </defs>
 
-        <rect width="100%" height="100%" fill={`url(#pattern-${pattern})`} />
-        <rect width="100%" height="100%" fill="url(#tile-fade)" />
+        <rect width="100%" height="100%" fill={`url(#${patternIds[pattern]})`} />
+        <rect width="100%" height="100%" fill={`url(#${fadeId})`} />
       </svg>
 
       <div className="absolute inset-0 bg-gradient-to-t from-white via-white/50 to-transparent dark:from-zinc-950 dark:via-zinc-950/50" />

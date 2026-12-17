@@ -33,9 +33,10 @@ export function Hero() {
               <ProfilePhoto />
             </div>
 
+            {/* Hidden for now — restore by removing `hidden`. */}
             <p
               style={{ gridArea: "bio" }}
-              className="animate-fade-up mx-auto max-w-2xl text-balance text-center text-lg leading-relaxed text-zinc-700 opacity-0 [animation-delay:80ms] sm:mx-0 sm:text-left sm:text-xl dark:text-zinc-300"
+              className="hidden animate-fade-up mx-auto max-w-2xl text-balance text-center text-lg leading-relaxed text-zinc-700 opacity-0 [animation-delay:80ms] sm:mx-0 sm:text-left sm:text-xl dark:text-zinc-300"
             >
               Software engineer building systems
               combining code, the physics of our universe, and hardware. With
