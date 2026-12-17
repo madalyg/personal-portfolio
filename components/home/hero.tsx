@@ -26,13 +26,6 @@ export function Hero() {
               <span className="text-zinc-950 dark:text-zinc-50">MADALY</span>
             </h1>
 
-            <p
-              style={{ gridArea: "tagline" }}
-              className="animate-fade-up min-w-0 text-balance text-center font-mono text-base tracking-wide text-zinc-950 opacity-0 [animation-delay:40ms] mt-4 sm:-mt-4 sm:text-left sm:text-lg dark:text-zinc-50"
-            >
-              Physics B.S. | Software, Test, &amp; Simulation
-            </p>
-
             <div
               style={{ gridArea: "photo" }}
               className="animate-fade-up shrink-0 justify-self-center opacity-0 [animation-delay:120ms] sm:justify-self-auto"
