@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo/page-metadata";
-import { categories } from "@/lib/data/categories";
-import { CategoryTile } from "@/components/projects/category-tile";
+import { ProjectConstellation } from "@/components/projects/project-constellation";
 import { PageIntro } from "@/components/ui/page-intro";
 
 export const metadata: Metadata = pageMetadata({
@@ -14,17 +13,17 @@ export const metadata: Metadata = pageMetadata({
 export default function ProjectsPage() {
   return (
     <div className="container-page py-16 sm:py-20">
-      <PageIntro
-        eyebrow="Selected Work"
-        title="Projects"
-        // description="Three disciplines documented in detail. Pick a category to see the full build log: tech/engineering stack, scope, and papers or repositories for each." 
-      />
-
-      <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
-        {categories.map((category) => (
-          <CategoryTile key={category.slug} category={category} />
-        ))}
+      {/* Hidden for now — restore by removing `hidden`. */}
+      <div className="hidden">
+        <PageIntro
+          eyebrow="Selected Work"
+          title="Projects"
+          // description="Three disciplines documented in detail. Pick a category to see the full build log: tech/engineering stack, scope, and papers or repositories for each."
+        />
       </div>
+      <h1 className="sr-only">Projects</h1>
+
+      <ProjectConstellation />
     </div>
   );
 }
