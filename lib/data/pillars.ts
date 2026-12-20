@@ -11,7 +11,8 @@ export const pillars: Pillar[] = [
     index: "01",
     title: "Software Engineering & Embedded Systems",
     description:
-      "Over two years building consumer-facing and internal software on the Internet-of-Things team at T-Mobile: the full lifecycle, from architecture to deployment.",
+      // Keep for later: "the full lifecycle, from architecture to deployment."
+      "Over two years building consumer-facing and internal software on the Internet-of-Things team developing wireless tracking devices at T-Mobile.",
     skills: [
       "Python / Java / TypeScript / C++",
       "AWS · PostgreSQL · Node.js · Flask",

@@ -271,8 +271,10 @@ export const projects: Project[] = [
     date: "2026-12-01",
     ongoing: true,
     image: "/projects/l1-flight-computer-v1-schematic.svg",
-    imageWidth: 2654,
-    imageHeight: 1829,
+    imageWidth: 3556,
+    imageHeight: 2159,
+    cardImageClassName:
+      "origin-[0%_42%] object-[0%_42%] scale-[1.85] group-hover:scale-[1.92]",
   },
   {
     slug: "portable-electric-cloud-chamber",

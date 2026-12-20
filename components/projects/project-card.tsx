@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { getProjectHref } from "@/lib/data/projects";
 import { Project, ProjectCategorySlug } from "@/lib/types";
-import { formatDate } from "@/lib/utils";
+import { cn, formatDate } from "@/lib/utils";
 import { Tag } from "@/components/ui/tag";
 import { ArrowUpRight } from "lucide-react";
 
@@ -27,7 +27,10 @@ export function ProjectCard({
             src={thumbnail}
             alt={project.title}
             fill
-            className="object-cover transition-transform duration-700 ease-precise group-hover:scale-[1.04]"
+            className={cn(
+              "object-cover transition-transform duration-700 ease-precise",
+              project.cardImageClassName ?? "group-hover:scale-[1.04]"
+            )}
             sizes="(min-width: 1024px) 400px, 100vw"
           />
         </div>
