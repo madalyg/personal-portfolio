@@ -114,6 +114,22 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             </div>
           )}
 
+          {project.additionalImages?.map((image) => (
+            <div
+              key={image.src}
+              className="relative flex w-full items-center justify-center overflow-hidden border border-zinc-200 bg-zinc-50 p-2 dark:border-zinc-800 dark:bg-zinc-900"
+            >
+              <Image
+                src={image.src}
+                alt={image.alt}
+                width={image.width}
+                height={image.height}
+                className="h-auto max-h-[640px] w-full object-contain"
+                sizes="(min-width: 1024px) 700px, 100vw"
+              />
+            </div>
+          ))}
+
           <p className="max-w-2xl text-base leading-relaxed text-zinc-700 sm:text-lg dark:text-zinc-300">
             {project.summary}
           </p>

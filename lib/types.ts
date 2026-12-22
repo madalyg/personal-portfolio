@@ -26,6 +26,12 @@ export interface Project {
   imageHeight?: number; // intrinsic pixel height of `image`, for correct aspect ratio on the detail page
   cardImage?: string; // optional override image for the project card thumbnail (falls back to `image` when absent)
   cardImageClassName?: string; // optional classes for the list-card thumbnail only; does not affect the detail-page image
+  additionalImages?: {
+    src: string;
+    width: number;
+    height: number;
+    alt: string;
+  }[]; // extra figures shown on the detail page after `image`
   classified?: boolean; // internal/confidential employer work — no public repo to link
   links?: {
     repo?: string;

@@ -8,6 +8,9 @@ export const projects: Project[] = [
     categories: ["software-engineering"],
     summary:
       "Lead backend developer for a T-Mobile DevEdge hackathon build: a geofenced anti-theft system that flags a bike as stolen the instant it leaves a locked zone, streams live location to a companion iOS app, and fires an automated SMS alert to the rider.",
+    highlights: [
+      "I built the backend: a serverless Python Lambda API backed by DynamoDB that stored and retrieved device data, with a ~25 ft geofence and SMS alerts demoed to my phone.",
+    ],
     stack: [
       "Python",
       "AWS Lambda",
@@ -273,6 +276,14 @@ export const projects: Project[] = [
     image: "/projects/l1-flight-computer-v1-schematic.svg",
     imageWidth: 3556,
     imageHeight: 2159,
+    additionalImages: [
+      {
+        src: "/projects/l1-flight-computer-pcb-backplane.svg",
+        width: 1750,
+        height: 865,
+        alt: "L1 Flight Computer PCB Backplane/Shield layout",
+      },
+    ],
     cardImageClassName:
       "origin-[0%_42%] object-[0%_42%] scale-[1.85] group-hover:scale-[1.92]",
   },
