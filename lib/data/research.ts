@@ -10,11 +10,11 @@ export const researchPapers: ResearchPaper[] = [
     date: "2025-11-01",
     ongoing: true,
     venue:
-      "16th International NASA-ESA LISA Symposium — poster, with Dr. Paola Rodriguez Hidalgo (UW Bothell) & Dr. Bryna Hazelton (UW eScience Institute)",
+      "16th International NASA-ESA LISA Symposium — with Dr. Paola Rodriguez Hidalgo (UW Bothell) & Dr. Bryna Hazelton (UW eScience Institute)",
     tags: ["Astrophysics", "Machine Learning"],
     pattern: "orbit",
     fileUrl: "/research/lisa-symposium-poster-abstract.pdf",
-    fileLabel: "Poster Abstract",
+    fileLabel: "Abstract",
     additionalFiles: [
       {
         label: "Symposium Paper",

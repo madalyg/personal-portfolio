@@ -31,7 +31,7 @@ const NODES: {
     slug: "software-engineering",
     x: 82,
     y: 62,
-    caption: "IoT, serverless, tooling",
+    caption: "IoT, cloud, tooling, AI + ML",
     labelSide: "below",
   },
 ];

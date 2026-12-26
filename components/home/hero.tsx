@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { ProfilePhoto } from "@/components/home/profile-photo";
-import { AuroraCanvas } from "@/components/home/aurora-canvas";
+import { StarfieldCanvas } from "@/components/home/starfield-canvas";
 
 export function Hero() {
   return (
     <section className="relative overflow-hidden">
-      <AuroraCanvas />
+      <StarfieldCanvas />
 
       <div className="container-page relative py-16 sm:py-24 md:py-32">
         <div className="relative">

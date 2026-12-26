@@ -17,9 +17,8 @@ export default function ResearchPage() {
     <div className="container-page py-16 sm:py-20">
       <ResearchHashScroll />
       <PageIntro
-        eyebrow="Published & Ongoing"
         title="Research"
-        description= "Selected writeups from coursework, independent study, and collaboration in astrophysics."
+        description="Selected writeups from coursework, independent study, and collaboration in astrophysics."
       />
 
       <div className="mt-12 flex flex-col gap-4">

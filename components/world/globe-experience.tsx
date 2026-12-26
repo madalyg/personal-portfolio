@@ -493,9 +493,9 @@ export function GlobeExperience() {
         />
       )}
 
-      {!locations && !loadError && (
-        <div className="absolute inset-0 flex items-center justify-center font-mono text-xs tracking-widest text-zinc-300">
-          booting systems...
+      {!loadError && (!locations || !globeReady) && (
+        <div className="absolute inset-0 z-20 flex items-center justify-center bg-[#04070a] font-mono text-sm text-zinc-300">
+          ...
         </div>
       )}
 
